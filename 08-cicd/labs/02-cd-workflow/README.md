@@ -38,7 +38,7 @@ Error: Process completed with exit code 1.
 ## 3) Creating the Personal Access Token (PAT)
 
 - I gave it read, write and delete permissions.
-- The expiry time on the token was kept as the default (never) - that's probably too much time seeing as the access permissions are very strong. 
+- The expiry time on the token was originally kept as the default (never) - that's probably too much time seeing as the access permissions are very strong. Since the creation of the token, I have since revoked it from Docker Hub.
 - Will consider taking down the token for security reasons.
 
 <img src="images/Screenshot (24).png" alt="alt text" width="700">
