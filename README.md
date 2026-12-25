@@ -22,7 +22,7 @@ Each module contains **labs/** – completed lab exercises.
 |--------|--------|
 | 01 - Linux |  OverTheWire lvl 1-20, filesystem/permissions labs | 
 | 02 - Bash | Arena scripts, backup/file-check automation | 
-| 03 - Git | Branching, stash, history, rebase sections completed. Other sections WIP | 
+| 03 - Git | Branching, stash, history and rebase | 
 | 04 - Networking | DNS basics, OSI model, IP addressing, routing, EC2 + NGINX assignment | 
 | 05 - Docker | Containerised a Multi Container Flask Web Application using Redis  | 
 | 06 - AWS | Built an AWS VPC with public and private subnets, routing, IGW and NAT Gateway, deployed two EC2 instances behind an ALB with no direct internet access. In this module I used 'ClickOps'. | 
