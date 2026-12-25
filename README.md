@@ -1,4 +1,4 @@
-# DevOps Learning Journey
+# DevOps Labs
 
 ## Repository Structure
 
